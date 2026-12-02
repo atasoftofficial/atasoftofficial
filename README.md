@@ -24,27 +24,26 @@
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" alt="line" width="100%">
 <br><br>
 
-## SISTEM ALTYAPILARI VE PROJELER
+## SYSTEM INFRASTRUCTURES AND PROJECTS
 
-ATASOFT ağında aktif olarak operasyonlarına devam eden bağlantılar aşağıda listelenmiştir:
+The connections currently active within the ATASOFT network are listed below:
 
-| Servis / Altyapı | Bağlantı Adresi | Platform Logosu |
+| Service / Infrastructure | Connection Address | Platform Logo |
 | :--- | :--- | :---: |
-| Merkez Altyapı | [atasoft.xyz](https://atasoft.xyz) | <img src="https://i.imgur.com/yGy5Vyu.png" width="24" alt="ATASOFT"> |
-| Destek Masası | [support.atasoft.xyz](https://support.atasoft.xyz) | <img src="https://i.imgur.com/yGy5Vyu.png" width="24" alt="ATASOFT"> |
-| AtasoftBOT Sistem | [bot.atasoft.xyz](https://bot.atasoft.xyz) | <img src="https://i.imgur.com/yGy5Vyu.png" width="24" alt="ATASOFT"> |
+| Central Infrastructure | [atasoft.xyz](https://atasoft.xyz) | <img src="https://i.imgur.com/yGy5Vyu.png" width="24" alt="ATASOFT"> |
+| Support Desk | [support.atasoft.xyz](https://support.atasoft.xyz) | <img src="https://i.imgur.com/yGy5Vyu.png" width="24" alt="ATASOFT"> |
+| AtasoftBOT System | [bot.atasoft.xyz](https://bot.atasoft.xyz) | <img src="https://i.imgur.com/yGy5Vyu.png" width="24" alt="ATASOFT"> |
 | Minecraft PvP | [pvp.atasoft.xyz](https://pvp.atasoft.xyz) | <img src="https://i.imgur.com/yGy5Vyu.png" width="24" alt="ATASOFT"> |
-| Güvenlik Doğrulama | [captcha.atasoft.xyz](https://captcha.atasoft.xyz) | <img src="https://i.imgur.com/yGy5Vyu.png" width="24" alt="ATASOFT"> |
-| Veri Transferi | [drop.atasoft.xyz](https://drop.atasoft.xyz) | <img src="https://i.imgur.com/yGy5Vyu.png" width="24" alt="ATASOFT"> |
-| İletişim Ağı | [discord.gg/38MMyjpT9Q](https://discord.gg/38MMyjpT9Q) | <img src="https://img.shields.io/badge/Discord-5865F2?style=flat&logo=discord&logoColor=white" height="24" alt="Discord"> |
-
+| Security Verification | [captcha.atasoft.xyz](https://captcha.atasoft.xyz) | <img src="https://i.imgur.com/yGy5Vyu.png" width="24" alt="ATASOFT"> |
+| Data Transfer | [drop.atasoft.xyz](https://drop.atasoft.xyz) | <img src="https://i.imgur.com/yGy5Vyu.png" width="24" alt="ATASOFT"> |
+| Communication Network | [discord.gg/38MMyjpT9Q](https://discord.gg/38MMyjpT9Q) | <img src="https://img.shields.io/badge/Discord-5865F2?style=flat&logo=discord&logoColor=white" height="24" alt="Discord"> |
 <br>
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" alt="line" width="100%">
 <br><br>
 
-## TEKNOLOJI YELPAZESI
+## TECHNOLOGY SPECTRUM
 
-Projelerde standart olarak kullanılan teknolojiler:
+Technologies used as standard in the projects:
 
 <div align="left">
   <a href="https://skillicons.dev">
@@ -56,15 +55,16 @@ Projelerde standart olarak kullanılan teknolojiler:
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" alt="line" width="100%">
 <br><br>
 
-## ILETIŞIM
+## COMMUNICATION
 
-Teknik destek ve yönetim süreçleri için belirlenen adresler:
+Addresses designated for technical support and management processes:
 
-*   Yönetim: management@atasoft.xyz
-*   Teknik Destek: support@atasoft.xyz
+*   Management: management@atasoft.xyz
+*   Customer Service / Support: support@atasoft.xyz
+*   Support Portal: [Support](https://support.atasoft.xyz)
 
 <br><br>
-## SON PAYLAŞIM
+## LATEST POST
 <div align="center">
   <img src="https://i.imgur.com/ij0U877.png" alt="GitHub Stats" height="180px"/>
 </div>
