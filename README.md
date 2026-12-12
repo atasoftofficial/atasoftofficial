@@ -22,12 +22,11 @@
     </a>
     <a href="https://atasoft.xyz">
       <img src="https://img.shields.io/badge/Status-Active%20Development-success?style=for-the-badge" alt="Development Status">
-      <a href="https://accounts.atasoft.xyz/u/atasoft" rel="me"><img src="https://accounts.atasoft.xyz/badge.php?u=atasoft" alt="ATASOFT verified profile" height="20"></a>
     </a>
   </p>
 
   <img src="https://komarev.com/ghpvc/?username=atasoftofficial&style=for-the-badge&color=00D4FF&label=PROFILE+VIEWS" alt="Profile Views">
-
+        <a href="https://accounts.atasoft.xyz/u/atasoft" rel="me"><img src="https://accounts.atasoft.xyz/badge.php?u=atasoft" alt="ATASOFT verified profile" height="20"></a>
 </div>
 
 <br>
